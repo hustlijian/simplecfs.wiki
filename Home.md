@@ -1,0 +1,1 @@
+SimpleCFS (Simple Coded File System)，a distributed file system use erasure code for data availability. This is a research project, just for graduate.
